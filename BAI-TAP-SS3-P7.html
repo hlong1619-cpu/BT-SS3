@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Giao diện Sở Thích</title>
+    <link rel="stylesheet" href="ss3-p7.css" />
+  </head>
+  <body>
+    <div class="frame" role="region" aria-label="Giao diện sở thích">
+      <div class="header">SỞ THÍCH CỦA BẠN</div>
+
+      <div class="content">
+        <div class="form-row" aria-label="Họ và tên">
+          <div class="label">Họ và tên</div>
+          <input type="text" placeholder="" />
+        </div>
+
+        <div class="form-row" aria-label="Email">
+          <div class="label">Email</div>
+          <input type="email" placeholder="" />
+        </div>
+
+        <div class="form-row" aria-label="Sở thích">
+          <div class="label" style="visibility: hidden">Sở thích</div>
+          <!-- để căn hàng như ảnh -->
+          <div class="checkboxes" style="width: 100%">
+            <label class="cb-item">
+              <input type="checkbox" />
+              Thể thao
+            </label>
+            <label class="cb-item">
+              <input type="checkbox" />
+              Âm nhạc
+            </label>
+            <label class="cb-item">
+              <input type="checkbox" />
+              Đọc sách
+            </label>
+
+            <label class="cb-item">
+              <input type="checkbox" />
+              Lướt web
+            </label>
+            <label class="cb-item">
+              <input type="checkbox" />
+              Chơi game
+            </label>
+            <label class="cb-item">
+              <input type="checkbox" />
+              Điện ảnh
+            </label>
+
+            <label class="cb-item" style="grid-column: span 3">
+              <input type="checkbox" />
+              Du lịch
+            </label>
+          </div>
+        </div>
+
+        <div class="actions" aria-label="Nút hành động">
+          <button type="button">Gửi thông tin</button>
+          <button type="button">Nhập lại</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
